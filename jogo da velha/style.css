@@ -1,0 +1,77 @@
+       body {
+            font-family: Arial, sans-serif;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: black;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .game-info {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .board {
+            display: grid;
+            grid-template-columns: repeat(3, 80px);
+            grid-template-rows: repeat(3, 80px);
+            gap: 2px;
+            margin: 0 auto 20px auto;
+            background: #3498db; /* azul para as linhas */
+            padding: 2px;
+            position: relative;
+        }
+
+        .cell {
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .cell.x p {
+            color: #e74c3c; /* X vermelho */
+            margin: 0;
+        }
+
+        .cell.o p {
+            color: #2ecc71; /* O verde */
+            margin: 0;
+        }
+
+        .winning-line {
+            position: absolute;
+            background: #e74c3c; /* linha vermelha */
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        button {
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
